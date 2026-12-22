@@ -712,7 +712,7 @@ function App() {
   return (
     <BrowserRouter>
       <ErrorBoundary>
-        <Suspense fallback={<h2>Loading page...</h2>}>
+        <Suspense fallback={<h2>Loading page....</h2>}>
           <Routes>
             <Route path="/login" element={<Login />} />
 
